@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ 
+    <title>Document</title>
+    <style>
+        body{
+            text-align: center;
+
+        }
+        nav{
+            background-color:rgb(0, 204, 255);
+            padding: 10px;
+
+        }
+        ul{
+            list-style-type:none;
+            margin: 0px;
+            padding: 0px;
+            overflow:hidden;
+        }
+        li{
+        float: left;
+        }
+        li a{
+            display:block;
+        }
+        li a:hover{
+            background-color: rgb(0, 255, 55);
+        }
+        img{
+            height: 400px;
+            width: 400px;
+            
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li>
+                <a href="index.html">home</a>
+            </li>
+            <li>
+                <a href="about.html">what ABOUT this</a>
+            </li>
+            <li>
+                <a href="contact.html">contact</a>
+            </li>
+        </ul>
+    </nav>
+    <h2>interesting information</h2>
+    <img src="https://media.craiyon.com/2025-04-23/_XCoLZS6SDudEcnZX6WANw.webp" alt="Im not gonna type img"> <br>
+    <button onclick="tiger()">Read more</button>
+    <p id="tiger-info"></p>
+    <img src="https://thumbs.dreamstime.com/b/cute-cartoon-lion-yellow-hair-blue-eyes-sitting-meadow-flowers-generative-ai-animal-design-instagram-facebook-290429001.jpg" alt="Im not gonna type img"> <br>
+    <button onclick="lion()">Read more</button>
+    <p id="lion-info"></p>
+    <script>
+        function tiger(){
+            document.getElementById("tiger-info").innerHTML="tigers are amazing sand powerful animals that instantly catch your attention. Thier orange coats with black stripes make them look both fierce and beautiful. they usually hunt alone using stealth and strength to catch thier prey. Deer, wild boar and other large animals are thier main meals. tigers live in diffrent parts of asia. Sadly habitiat loss and poaching put them in danger. But stil they remain symbols of courage strength and beauty all over the world. "
+        }
+        function lion(){
+            document.getElementById("lion-info").innerHTML="Lions are large, powerful carnivores known as the kings of the jungle, though they typically live in grasslands and savannas rather than jungles. Native to parts of Africa and a small region in India, lions are unique among big cats for their social behavior, living in groups called prides. A pride usually consists of several related females, their cubs, and a few dominant males. Male lions are easily recognized by their impressive manes, which vary in color and size. Lions are apex predators, hunting large animals like zebras, antelopes, and buffalo, often working together to take down prey. Despite their strength and status, lions face threats from habitat loss, human conflict, and poaching, making conservation efforts critical for their survival."
+        }
+    </script>
+</body>
+</html>
